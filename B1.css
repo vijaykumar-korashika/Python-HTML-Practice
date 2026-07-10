@@ -1,0 +1,31 @@
+.button{
+    height: 36px;
+    width: 100px;
+    border-width: 0px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+    text-align: center;
+    color: black;
+    background: #dd9191;
+    
+    
+}
+.button-green{
+    background-color: aquamarine;
+}
+.button-blue{
+    background-color: blue;
+}
+
+.A1{
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: cornsilk;
+    text-align: center;
+}
+
+.S1{
+    margin-left: 40px;
+
+}

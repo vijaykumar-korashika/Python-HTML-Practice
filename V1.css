@@ -1,0 +1,55 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* body {
+    font-family: 'Roboto', sans-serif;
+    background-image: url('https://unsplash.com/photos/a-tree-with-white-flowers-in-front-of-a-blue-sky-HAv6QQch0S0');
+}; */
+
+
+.body{
+    background-image: url('https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg');
+}
+.card{
+    text-align: center;
+    color: rgb(243, 230, 230);
+
+    /* background-color: rgb(35, 6, 225); */
+    /* background-image: url('https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg'); */
+
+}
+
+
+.h2{
+    font-style: italic;
+    color: rgb(244, 239, 239);
+    text-align: center;
+    height: fit-content;
+
+}
+
+.h3{
+    /* color: rgb(85, 9, 191); */
+    font-size: larger;
+    text-align: center;
+    color: rgb(220, 90, 20);
+
+}
+
+.button{
+     
+   
+    height: 10%;
+    width: 20%;
+    color: orange;
+    border-radius: 17px;
+    border-color: whitesmoke;
+    background-color: aquamarine;
+    font: bold;
+    font-size: large;
+    text-align: center;
+} 
+
+.B1{
+    text-align: center;
+}

@@ -1,0 +1,36 @@
+.M1{
+    text-align: center;
+    padding: 15px;
+}
+
+.icon-all{
+    padding: 10px;
+    box-shadow: inset;
+}
+
+.follow-section-heading{ 
+    
+    font-size: large;
+}
+
+.icon-1{
+    font-size: 30px;
+    color: yellow;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+.icon-2{
+    font-size: 30px;
+    color: rgb(248, 8, 140);
+    border-radius: 25px;
+    padding: 10px;
+}
+
+
+.icon-3{
+    font-size: 30px;
+    color: rgb(48, 48, 167);
+    border-radius: 25px;
+    padding: 10px;
+}
